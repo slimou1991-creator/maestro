@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Le Maestro, restaurant à Boumerdès</title>
+<meta name="description" content="Restaurant Le Maestro à Boumerdès : grillades, poissons et fruits de mer. Réservation au 0662 93 19 36.">
+<link rel="icon" href="images/logo.jpg">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;800&family=Mulish:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a href="#accueil" class="marque"><img src="images/logo.jpg" alt="" width="48" height="48">Le Maestro</a>
+  <button id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav">
+    <a href="#apropos">À propos</a><a href="#plats">Nos plats</a><a href="#horaires">Horaires</a><a href="#contact">Réserver</a><a href="#adresse">Adresse</a>
+  </nav>
+  <a class="btn" href="tel:+213662931936">Appeler</a>
+</header>
+<main>
+<section id="accueil">
+  <div>
+    <p id="statut" hidden></p>
+    <h1>Le Maestro</h1>
+    <p>Poissons, fruits de mer et viandes, servis avec soin à Boumerdès.</p>
+    <a class="btn" href="#contact">Réserver</a>
+    <a class="btn contour" href="https://maps.app.goo.gl/rAVbE7n3rxgWMHr79" target="_blank" rel="noopener">Voir l’itinéraire</a>
+  </div>
+</section>
+<section id="apropos">
+  <h2>Une table à Boumerdès</h2>
+  <p>Au Maestro, les assiettes arrivent généreuses et joliment dressées. Venez en famille ou entre amis partager un plateau de la mer ou une belle pièce de viande, dans une salle chaleureuse.</p>
+</section>
+<section id="plats">
+  <h2>Nos plats</h2>
+  <div class="galerie">
+    <button><img loading="lazy" src="images/fruits-de-mer.jpg" alt="Grand plateau de fruits de mer"><span>Plateau de la mer</span></button>
+    <button><img loading="lazy" src="images/poisson.jpg" alt="Poisson grillé et calamars frits"><span>Poisson et calamars</span></button>
+    <button><img loading="lazy" src="images/viande.jpg" alt="Viande en sauce aux champignons"><span>Viande aux champignons</span></button>
+    <button><img loading="lazy" src="images/plats-chef.jpg" alt="Deux assiettes présentées en salle"><span>Nos assiettes</span></button>
+  </div>
+</section>
+<section id="horaires">
+  <h2>Horaires</h2>
+  <dl>
+    <div><dt>Samedi au jeudi</dt><dd>11h à 00h00</dd></div>
+    <div><dt>Vendredi</dt><dd>18h à 00h00</dd></div>
+  </dl>
+</section>
+<section id="contact">
+  <h2>Réservez votre table</h2>
+  <p>Appelez-nous à l’un de ces numéros.</p>
+  <a class="tel" href="tel:+213662931936">0662 93 19 36</a>
+  <a class="tel" href="tel:+213775500280">0775 50 02 80</a>
+</section>
+<section id="adresse">
+  <h2>Nous trouver</h2>
+  <p>Boumerdès ville, Algérie</p>
+  <a class="btn" href="https://maps.app.goo.gl/rAVbE7n3rxgWMHr79" target="_blank" rel="noopener">Ouvrir dans Google Maps</a>
+</section>
+</main>
+<footer>
+  <img src="images/logo.jpg" alt="Logo Le Maestro" width="90" height="90" loading="lazy">
+  <p>Tous les jours de 11h à 00h00, le vendredi à partir de 18h</p>
+  <p><a href="tel:+213662931936">0662 93 19 36</a> et <a href="tel:+213775500280">0775 50 02 80</a></p>
+</footer>
+<dialog id="zoom"><img alt=""><form method="dialog"><button class="btn">Fermer</button></form></dialog>
+<script src="script.js"></script>
+</body>
+</html>
